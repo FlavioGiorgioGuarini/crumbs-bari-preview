@@ -1,0 +1,8 @@
+:HL["/crumbs-bari-preview/_next/static/chunks/3yd2fjdl3-4he.css","style"]
+:HL["/crumbs-bari-preview/_next/static/chunks/36j939pxfsl36.css","style"]
+:HL["/crumbs-bari-preview/_next/static/chunks/3obh_46-q5p8j.css","style"]
+:HL["/crumbs-bari-preview/media/geist-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2","media":"(min-width: 761px) and (pointer: fine)"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"path","t":"oc","k":"carrello","s":[]},"h":65600,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"pl","s":["carrello","checkout","informazioni","negozio","shop","spedizioni","storia","tessera"]},"h":196656,"c":"$Q2"}]]
+0:{"b":"YqhXxuhgkYDD1bfjcVgCV","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

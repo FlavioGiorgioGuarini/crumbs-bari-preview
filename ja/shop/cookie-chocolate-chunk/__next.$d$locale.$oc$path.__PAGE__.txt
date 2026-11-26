@@ -1,0 +1,50 @@
+3:"$Sreact.fragment"
+4:"/crumbs-bari-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/crumbs-bari-preview/_next/static/chunks/3i0lijrmgr45q.js"
+c:"/crumbs-bari-preview/_next/static/chunks/0k7qlb9_v7p0a.js"
+d:"/crumbs-bari-preview/_next/static/chunks/0p5ey_lzwt0gk.js"
+e:I[44133,["$b","$c","$d"],"PageMessages"]
+f:I[22016,["$b","$c","$d"],""]
+10:I[5500,["$b","$c","$d"],"Image"]
+11:I[39571,["$b","$c","$d"],"ProductControls"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$Le",null,{"messages":{"product.variant":"種類","product.soldOption":"{variant} · 売り切れ","product.sold":"この種類は売り切れです。","product.pricePending":"価格未確定","product.loadingError":"種類を読み込めませんでした。","product.stockPending":"在庫状況は確認中です。","product.demoNotice":"プレビュー用の商品です。価格と販売状況は確認中です。","product.quantity":"数量","product.add":"カートに入れる","product.addDemo":"デモ用カートに入れる","product.viewCart":"カートを見る"},"children":["$","section",null,{"className":"shell page-block","children":[false,["$","nav",null,{"aria-label":"パンくずリスト","className":"breadcrumbs","children":[["$","$Lf",null,{"href":"/ja/","children":"ホーム"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Lf",null,{"href":"/ja/shop/","children":"オンラインショップ"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","bdi",null,{"aria-current":"page","children":"Chocolate Chunk"}]]}],["$","div",null,{"className":"product-page","children":[["$","figure",null,{"className":"detail-photo","data-theme":"rose","children":[["$","$L10",null,{"src":"/crumbs-bari-preview/media/poster-chunk-480.webp","alt":"チョコレートのかけらが見えるこんがりしたクッキーの立体モデル","width":440,"height":500,"sizes":"(max-width: 760px) 88vw, 45vw","fetchPriority":"high"}],["$","figcaption",null,{"children":"デモの例"}]]}],["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"クッキー"}],["$","h1",null,{"children":"Chocolate Chunk"}],["$","p",null,{"children":"厚みのあるこんがりしたクッキー。表面にはごろっとしたチョコレートが見えます。"}],["$","$L11",null,{"product":{"slug":"cookie-chocolate-chunk","key":"chunk","image":"cookie-chunk.webp","theme":"rose","category":"Cookies","demoVariant":"demo-chunk"}}],["$","details",null,{"className":"info-details","children":[["$","summary",null,{"children":"原材料・アレルゲン・保存方法"}],["$","p",null,{"children":"食品表示、重量、保存方法はCrumbsの製造所に確認予定です。"}],["$","$Lf",null,{"href":"/ja/informazioni/#allergeni","children":"アレルゲン情報"}]]}],["$","details",null,{"className":"info-details","children":[["$","summary",null,{"children":"配送と店頭受取"}],["$","p",null,{"children":"配送と、オンライン注文の店頭受取は準備中です。"}],["$","$Lf",null,{"href":"/ja/spedizioni/","children":["配送と店頭受取"," ",["$","svg",null,{"aria-hidden":"true","width":"16","height":"16","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M3 12h17m-6-6 6 6-6 6"}]}]]}]]}]]}]]}]]}]}],[["$","script","script-0",{"src":"/crumbs-bari-preview/_next/static/chunks/0p5ey_lzwt0gk.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"path","t":"oc","k":"shop/cookie-chocolate-chunk","s":[]},"h":65600,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ja","s":["carrello","checkout","informazioni","negozio","shop","spedizioni","storia","tessera"]},"h":196656,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Chocolate Chunk | Crumbs Bari"}],["$","meta","1",{"name":"description","content":"厚みのあるこんがりしたクッキー。表面にはごろっとしたチョコレートが見えます。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ja/shop/cookie-chocolate-chunk/"}],["$","link","4",{"rel":"alternate","hrefLang":"it","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/it/shop/cookie-chocolate-chunk/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/en/shop/cookie-chocolate-chunk/"}],["$","link","6",{"rel":"alternate","hrefLang":"es","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/es/shop/cookie-chocolate-chunk/"}],["$","link","7",{"rel":"alternate","hrefLang":"ru","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ru/shop/cookie-chocolate-chunk/"}],["$","link","8",{"rel":"alternate","hrefLang":"de","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/de/shop/cookie-chocolate-chunk/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-Hans","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/zh-hans/shop/cookie-chocolate-chunk/"}],["$","link","10",{"rel":"alternate","hrefLang":"ja","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ja/shop/cookie-chocolate-chunk/"}],["$","link","11",{"rel":"alternate","hrefLang":"pt-BR","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/pt-br/shop/cookie-chocolate-chunk/"}],["$","link","12",{"rel":"alternate","hrefLang":"pt-PT","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/pt-pt/shop/cookie-chocolate-chunk/"}],["$","link","13",{"rel":"alternate","hrefLang":"ko","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ko/shop/cookie-chocolate-chunk/"}],["$","link","14",{"rel":"alternate","hrefLang":"pl","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/pl/shop/cookie-chocolate-chunk/"}],["$","link","15",{"rel":"alternate","hrefLang":"fr","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/fr/shop/cookie-chocolate-chunk/"}],["$","link","16",{"rel":"alternate","hrefLang":"uk","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/uk/shop/cookie-chocolate-chunk/"}],["$","link","17",{"rel":"alternate","hrefLang":"ar","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ar/shop/cookie-chocolate-chunk/"}],["$","link","18",{"rel":"alternate","hrefLang":"sw","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/sw/shop/cookie-chocolate-chunk/"}],["$","link","19",{"rel":"alternate","hrefLang":"de-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/de-ch/shop/cookie-chocolate-chunk/"}],["$","link","20",{"rel":"alternate","hrefLang":"fr-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/fr-ch/shop/cookie-chocolate-chunk/"}],["$","link","21",{"rel":"alternate","hrefLang":"it-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/it-ch/shop/cookie-chocolate-chunk/"}],["$","link","22",{"rel":"alternate","hrefLang":"rm-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/rm-ch/shop/cookie-chocolate-chunk/"}],["$","link","23",{"rel":"alternate","hrefLang":"x-default","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/shop/cookie-chocolate-chunk/"}],["$","meta","24",{"property":"og:title","content":"Chocolate Chunk | Crumbs Bari"}],["$","meta","25",{"property":"og:description","content":"厚みのあるこんがりしたクッキー。表面にはごろっとしたチョコレートが見えます。"}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$9"}},"a":"$@2c","u":"$@2d","b":"YqhXxuhgkYDD1bfjcVgCV"}
+2e:I[27201,["$4"],"IconMark"]
+14:null
+1a:["$","meta","26",{"property":"og:url","content":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ja/shop/cookie-chocolate-chunk/"}]
+1b:["$","meta","27",{"property":"og:site_name","content":"Crumbs Bari"}]
+1c:["$","meta","28",{"property":"og:locale","content":"ja"}]
+1d:["$","meta","29",{"property":"og:image","content":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/media/preview/cover.webp"}]
+1e:["$","meta","30",{"property":"og:image:width","content":"1200"}]
+1f:["$","meta","31",{"property":"og:image:height","content":"630"}]
+20:["$","meta","32",{"property":"og:image:alt","content":"Crumbs Bariのクッキーとポイントカード"}]
+21:["$","meta","33",{"property":"og:type","content":"website"}]
+22:["$","meta","34",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","35",{"name":"twitter:title","content":"Chocolate Chunk | Crumbs Bari"}]
+24:["$","meta","36",{"name":"twitter:description","content":"厚みのあるこんがりしたクッキー。表面にはごろっとしたチョコレートが見えます。"}]
+25:["$","meta","37",{"name":"twitter:image","content":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/media/preview/cover.webp"}]
+26:["$","meta","38",{"name":"twitter:image:alt","content":"Crumbs Bariのクッキーとポイントカード"}]
+27:["$","meta","39",{"name":"twitter:image:width","content":"1200"}]
+28:["$","meta","40",{"name":"twitter:image:height","content":"630"}]
+29:["$","link","41",{"rel":"icon","href":"/crumbs-bari-preview/media/preview/icon.png","sizes":"64x64","type":"image/png"}]
+2a:["$","$L2e","42",{}]
+2d:true
+9:300
+9:C
+2c:0
+7:"$undefined"
+15:"$undefined"
+2b:"$undefined"

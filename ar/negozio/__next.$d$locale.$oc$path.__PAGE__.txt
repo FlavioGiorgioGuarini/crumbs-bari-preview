@@ -1,0 +1,42 @@
+3:"$Sreact.fragment"
+4:"/crumbs-bari-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/crumbs-bari-preview/_next/static/chunks/3i0lijrmgr45q.js"
+c:"/crumbs-bari-preview/_next/static/chunks/0k7qlb9_v7p0a.js"
+d:"/crumbs-bari-preview/_next/static/chunks/0p5ey_lzwt0gk.js"
+e:I[44133,["$b","$c","$d"],"PageMessages"]
+f:I[85547,["$b","$c","$d"],"SocialLinks"]
+10:I[66082,["$b","$c","$d"],"FlagExperience"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$Le",null,{"messages":{"scene.flagAlt":"علم الولايات المتحدة وفيه 50 نجمة و13 خطًا"},"children":["$","section",null,{"className":"store","id":"punto-vendita","children":["$","div",null,{"className":"shell store-grid","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow","children":"تفضّل بزيارتنا"}],["$","h1",null,{"children":"نلتقي في باري."}],["$","address",null,{"children":[["$","svg",null,{"aria-hidden":"true","width":"21","height":"21","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M19 9c0 5-7 12-7 12S5 14 5 9a7 7 0 1 1 14 0Zm-4 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"}]}],["$","bdi",null,{"dir":"ltr","children":"Via Giulio Petroni 14/B, Bari"}]]}],[["$","p",null,{"children":"راجع تحديثات قنوات Crumbs لمعرفة ساعات العمل قبل الزيارة."}],false,false,false],["$","div",null,{"className":"button-row","children":[["$","a",null,{"className":"button primary","href":"https://www.google.com/maps/search/?api=1&query=Crumbs%20Via%20Giulio%20Petroni%2014%2FB%20Bari","children":["افتح الخريطة"," ",["$","svg",null,{"aria-hidden":"true","width":"21","height":"21","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M6 18 18 6M7 6h11v11"}]}]]}],false]}],["$","$Lf",null,{}]]}],["$","$L10",null,{}]]}]}]}],[["$","script","script-0",{"src":"/crumbs-bari-preview/_next/static/chunks/0p5ey_lzwt0gk.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"path","t":"oc","k":"negozio","s":[]},"h":65600,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":["carrello","checkout","informazioni","negozio","shop","spedizioni","storia","tessera"]},"h":196656,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"متجرنا | Crumbs Bari"}],["$","meta","1",{"name":"description","content":"أين تجد Crumbs Bari، في ⁦Via Giulio Petroni 14/B⁩."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ar/negozio/"}],["$","link","4",{"rel":"alternate","hrefLang":"it","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/it/negozio/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/en/negozio/"}],["$","link","6",{"rel":"alternate","hrefLang":"es","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/es/negozio/"}],["$","link","7",{"rel":"alternate","hrefLang":"ru","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ru/negozio/"}],["$","link","8",{"rel":"alternate","hrefLang":"de","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/de/negozio/"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-Hans","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/zh-hans/negozio/"}],["$","link","10",{"rel":"alternate","hrefLang":"ja","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ja/negozio/"}],["$","link","11",{"rel":"alternate","hrefLang":"pt-BR","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/pt-br/negozio/"}],["$","link","12",{"rel":"alternate","hrefLang":"pt-PT","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/pt-pt/negozio/"}],["$","link","13",{"rel":"alternate","hrefLang":"ko","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ko/negozio/"}],["$","link","14",{"rel":"alternate","hrefLang":"pl","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/pl/negozio/"}],["$","link","15",{"rel":"alternate","hrefLang":"fr","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/fr/negozio/"}],["$","link","16",{"rel":"alternate","hrefLang":"uk","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/uk/negozio/"}],["$","link","17",{"rel":"alternate","hrefLang":"ar","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ar/negozio/"}],["$","link","18",{"rel":"alternate","hrefLang":"sw","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/sw/negozio/"}],["$","link","19",{"rel":"alternate","hrefLang":"de-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/de-ch/negozio/"}],["$","link","20",{"rel":"alternate","hrefLang":"fr-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/fr-ch/negozio/"}],["$","link","21",{"rel":"alternate","hrefLang":"it-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/it-ch/negozio/"}],["$","link","22",{"rel":"alternate","hrefLang":"rm-CH","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/rm-ch/negozio/"}],["$","link","23",{"rel":"alternate","hrefLang":"x-default","href":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/negozio/"}],["$","meta","24",{"property":"og:title","content":"متجرنا | Crumbs Bari"}],["$","meta","25",{"property":"og:description","content":"أين تجد Crumbs Bari، في ⁦Via Giulio Petroni 14/B⁩."}],["$","meta","26",{"property":"og:url","content":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/ar/negozio/"}],["$","meta","27",{"property":"og:site_name","content":"Crumbs Bari"}],["$","meta","28",{"property":"og:locale","content":"ar"}],["$","meta","29",{"property":"og:image","content":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/media/preview/cover.webp"}],["$","meta","30",{"property":"og:image:width","content":"1200"}],["$","meta","31",{"property":"og:image:height","content":"630"}],["$","meta","32",{"property":"og:image:alt","content":"Crumbs Bari، الكوكيز وبطاقة الولاء"}],"$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$9"}},"a":"$@24","u":"$@25","b":"YqhXxuhgkYDD1bfjcVgCV"}
+26:I[27201,["$4"],"IconMark"]
+13:null
+19:["$","meta","33",{"property":"og:type","content":"website"}]
+1a:["$","meta","34",{"name":"twitter:card","content":"summary_large_image"}]
+1b:["$","meta","35",{"name":"twitter:title","content":"متجرنا | Crumbs Bari"}]
+1c:["$","meta","36",{"name":"twitter:description","content":"أين تجد Crumbs Bari، في ⁦Via Giulio Petroni 14/B⁩."}]
+1d:["$","meta","37",{"name":"twitter:image","content":"https://flaviogiorgioguarini.github.io/crumbs-bari-preview/media/preview/cover.webp"}]
+1e:["$","meta","38",{"name":"twitter:image:alt","content":"Crumbs Bari، الكوكيز وبطاقة الولاء"}]
+1f:["$","meta","39",{"name":"twitter:image:width","content":"1200"}]
+20:["$","meta","40",{"name":"twitter:image:height","content":"630"}]
+21:["$","link","41",{"rel":"icon","href":"/crumbs-bari-preview/media/preview/icon.png","sizes":"64x64","type":"image/png"}]
+22:["$","$L26","42",{}]
+25:true
+9:300
+9:C
+24:0
+7:"$undefined"
+14:"$undefined"
+23:"$undefined"
